@@ -1,5 +1,60 @@
-<!doctype html>
-<html lang="pt-BR">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BRUMA</title></head>
-<body><main><h1>BRUMA</h1><p>Site em preparação.</p></main></body>
-</html>
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Coleção Ski Mulher FW26 · BRUMA</title><meta name="description" content="BRUMA FW26 — looks de ski, peças técnicas e um concierge pessoal de montanha. O teu ponto de vista na montanha."><meta name="theme-color" content="#07090c"><link rel="stylesheet" href="style.css?v=bruma2"></head><body>
+<header id="hdr">
+ <div class="strip mono"><div class="l"><button type="button" data-g="Homem">Homem</button><span class="sep"></span><button type="button" class="on" data-g="Mulher">Mulher</button></div>
+ <div class="r"><a href="#loja">Visitar a loja ↗</a><span class="sep"></span><span>PT · MT</span></div></div>
+ <nav class="nav">
+  <div class="links mono"><a href="#ask" aria-label="Perguntar" class="ico">⌕</a><a href="#loja">Loja</a><a href="#loja">Presentes</a><a href="#loja">Esquis<sup>Novo</sup></a><a href="#looks">Looks</a><a href="#loja">Urbano<sup>↗</sup></a></div>
+  <button id="burger" aria-expanded="false" aria-label="Abrir menu"><i></i><i></i><i></i></button>
+  <a class="logo" href="index.html"><span>BRUMA</span><small>Point of View</small></a>
+  <div class="acts"><a class="passport mono" href="#passaporte"><span>Passaporte da Montanha</span><b>Definir montanha</b></a>
+  <a class="ico" href="conta.html" id="loginBtn" aria-label="Conta">◎</a><a class="ico bag" href="encomenda.html" aria-label="Encomenda"><svg width="25" height="22" viewBox="0 0 27 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h19l-1.6 13H5.6L4 8z"/><path d="M9 8V6a4.5 4.5 0 0 1 9 0v2"/></svg><span id="encCount"></span></a></div>
+ </nav>
+</header>
+<div id="menu" aria-hidden="true">
+ <div class="menu-top"><button class="fechar" aria-label="Fechar menu">×</button><a class="logo" href="index.html"><span>BRUMA</span><small>Point of View</small></a><a class="ico" href="encomenda.html" aria-label="Encomenda"><svg width="25" height="22" viewBox="0 0 27 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h19l-1.6 13H5.6L4 8z"/><path d="M9 8V6a4.5 4.5 0 0 1 9 0v2"/></svg></a></div>
+ <div class="gender mono"><button type="button" data-g="Homem">Homem</button><button type="button" class="on" data-g="Mulher">Mulher</button></div>
+ <nav class="menu-links mono">
+  <a href="#loja">Loja <span>›</span></a><a href="#loja">Guia de presentes <span>›</span></a><a href="#loja">Esquis <em>Novo</em><span>›</span></a><a href="#looks">Looks <span>›</span></a><a href="#loja">Urbano <em>Na loja</em><span>›</span></a><a href="#passaporte">Montanhas <span>›</span></a>
+ </nav>
+ <a class="menu-login" href="conta.html"><span class="ico">◎</span><span><b class="mono">Entrar</b><small class="mono">Para uma experiência à medida</small></span><span>›</span></a>
+ <div class="menu-foot mono"><a href="#loja">↗ Visitar a loja</a><span>PT · MT</span></div>
+</div>
+<main>
+<section class="hero"><img class="poster" id="heroPoster" alt="Esquiadora com esquis em fundo preto de estúdio"><video id="heroVideo" autoplay muted loop playsinline></video><div class="snow" id="snow"></div>
+ <div class="hero-ask">
+  <div class="eyebrow mono">Experimenta o novo agente BRUMA</div>
+  <button type="button" id="heroQ" class="hero-q">O que vestir num dia de neve funda em <i>Verbier</i>?</button>
+  <div class="hero-cta"><a class="btn clip" href="#looks">Explorar looks</a><a class="btn clip ghost" href="#loja">Ver a coleção</a></div>
+ </div>
+ <button type="button" id="muteBtn" class="mute mono" aria-label="Som do filme">Som</button>
+ <a class="scroll mono" href="#looks">Desliza ↓</a>
+</section>
+
+<section id="looks"><div class="wrap"><div class="sec-head rv"><div><div class="eyebrow mono">Looks</div><h2>Descobre os looks desta época</h2></div><div class="arrows"><button type="button" data-rail="rail" data-dir="-1" aria-label="Anterior">←</button><button type="button" data-rail="rail" data-dir="1" aria-label="Seguinte">→</button></div></div>
+<div class="rail" id="rail"></div></div></section>
+
+<section id="colecao"><div class="wrap"><div class="sec-head rv"><div><div class="eyebrow mono">Equipamento para hoje</div><h2>Meio do inverno</h2><p class="sub">O coração do inverno: peças escolhidas para os dias mais frios na montanha.</p></div><a class="btn clip ghost small" href="#loja">Ver tudo</a></div>
+<div class="filters mono" id="filters"></div><div class="rail" id="rail2"></div></div></section>
+
+<section class="ask" id="ask"><div class="wrap rv"><div class="eyebrow mono">Experimenta o novo agente BRUMA</div><h2>Pergunta à BRUMA</h2>
+<p class="sub">De detalhes de produtos e conselhos de estilo a viagens e presentes, pede recomendações personalizadas.</p>
+<form id="askForm"><input id="askInput" placeholder="Pergunta sobre um produto, uma viagem, um presente" aria-label="A tua pergunta"><button class="btn clip" type="submit">Perguntar</button></form>
+<div class="chips"><button class="chip" data-q="Completa o meu kit de freeride">Completa o meu kit</button><button class="chip" data-q="O que levo para a minha próxima viagem a Verbier?">O que levo para Verbier?</button><button class="chip" data-q="Que casaco é quente o suficiente para −15°?">Quente para −15°?</button><button class="chip" data-q="Monta um look para neve de primavera">Look de primavera</button></div></div></section>
+
+<section class="pass" id="passaporte"><div class="wrap rv"><div class="eyebrow mono">Passaporte da Montanha</div><h2>Equipamento escolhido para onde e como esquias</h2>
+<p class="sub">Define a tua montanha de casa e o teu estilo uma vez — cada visita molda-se a eles.</p>
+<div class="mountains" id="mountains"></div><p id="passMsg"></p>
+<div style="margin-top:22px"><a class="btn clip" href="conta.html">Criar o meu passaporte</a></div></div></section>
+
+<section id="loja"><div class="wrap"><div class="sec-head rv"><div><div class="eyebrow mono">Loja</div><h2>Coleção de ski</h2><p class="sub">Em pista, freeride e après, em lã e caxemira.</p></div></div>
+<input class="search" id="search" placeholder="Procurar na coleção" aria-label="Procurar na loja">
+<div class="grid" id="grid"></div><p id="semRes" style="display:none;color:rgba(255,255,255,.6)">Sem peças para essa procura.</p></div></section>
+
+<section class="film"><img id="filmPoster" alt="Filme da campanha FW26"><div class="film-in rv"><div class="eyebrow mono">Filme da campanha FW26</div><h2>Neve fresca,<br>a cair aqui também.</h2><div style="margin-top:22px"><a class="btn clip" href="#loja">Ver a coleção</a></div></div></section>
+</main>
+<footer><div class="grande">BRUMA</div><div class="mono" style="color:rgba(255,255,255,.6);letter-spacing:.32em">Point of View</div>
+<div class="flinks mono"><a href="#loja">Loja</a><a href="#looks">Looks</a><a href="#passaporte">Passaporte</a><a href="conta.html">Conta</a><a href="chat.html">Pergunta</a><a href="encomenda.html">Encomenda</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></div>
+<p>Pagamento M-Pesa e e-Mola · Entrega em todo o país</p><p style="margin-top:14px">© 2026 BRUMA</p></footer>
+<div class="dock"><a href="#loja"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.3-4.3"/></svg>&nbsp;Procurar</a><a href="#ask">— Pergunta à BRUMA</a></div>
+<div id="aviso"></div>
+<script src="img.js?v=bruma2"></script><script src="produtos.js?v=bruma2"></script><script src="supabase.js?v=bruma2"></script><script src="app.js?v=bruma2"></script></body></html>
